@@ -1,0 +1,28 @@
+# Build & Gradle
+.gradle/
+build/
+app/build/
+app/.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local machine config & secrets
+local.properties
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local agent / workspace memory (never publish)
+.projectmem/
+.codegraph/

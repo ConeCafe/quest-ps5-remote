@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quest PS5 Remote XR</string>
+
+    <!-- Presets -->
+    <string name="preset_1080_h265_high">1080p · 60 FPS · H.265 High (25 Mbps)</string>
+    <string name="preset_1080_h265_ultra">1080p · 60 FPS · H.265 Ultra (35 Mbps)</string>
+    <string name="preset_1080_h265_max">1080p · 60 FPS · H.265 Max (50 Mbps)</string>
+    <string name="preset_1080_h264_high">1080p · 60 FPS · H.264 High (25 Mbps)</string>
+    <string name="preset_1080_h265_hdr">1080p · 60 FPS · H.265 HDR (35 Mbps, experimental)</string>
+    <string name="preset_720_h265">720p · 60 FPS · H.265 (12 Mbps)</string>
+
+    <!-- Language toggle -->
+    <string name="lang_toggle_label">EN / ES</string>
+    <string name="lang_current_badge">Lang: EN</string>
+
+    <!-- 3D OpenXR Launcher & Cinema HUD -->
+    <string name="xr_title">Quest PS5 Remote · 3D OpenXR Cinema</string>
+    <string name="xr_console_unpaired">Not paired</string>
+    <string name="xr_console_summary">Console: %1$s  ·  Passthrough: %2$d%%</string>
+    <string name="xr_btn_connect_3d">CONNECT IN 3D CINEMA (%1$s)</string>
+    <string name="xr_btn_wake">Wake PS5</string>
+    <string name="xr_btn_pair_pin">Pair PS5 (Enter PIN)</string>
+    <string name="xr_btn_quality">Quality: %1$s</string>
+    <string name="xr_btn_pair_settings">Pair / 2D Settings</string>
+    <string name="xr_btn_pt_down">Passthrough -</string>
+    <string name="xr_btn_pt_up">Passthrough +</string>
+    <string name="xr_btn_recenter">Recenter</string>
+    <string name="xr_btn_exit">Exit</string>
+    <string name="xr_btn_touchpad">Touchpad</string>
+    <string name="xr_btn_ps">PS Button</string>
+    <string name="xr_btn_keyframe">Keyframe</string>
+    <string name="xr_btn_hide_hud">Hide HUD</string>
+    <string name="xr_btn_size_down">Size -</string>
+    <string name="xr_btn_size_up">Size +</string>
+    <string name="xr_btn_curve_down">Curve -</string>
+    <string name="xr_btn_curve_up">Curve +</string>
+    <string name="xr_btn_room_down">Room -</string>
+    <string name="xr_btn_room_up">Room +</string>
+    <string name="xr_btn_haptics_on">Vibration: ON</string>
+    <string name="xr_btn_haptics_off">Vibration: OFF</string>
+    <string name="xr_btn_disconnect_menu">Disconnect &amp; return to menu</string>
+    <string name="xr_cinema_metrics">Screen: ~%1$d"  ·  Curve: %2$d%%  ·  Passthrough: %3$d%%  ·  Shortcut: L1+R1+Menu</string>
+    <string name="xr_hint_launcher">Quest Touch: A=✕ B=○ X=□ Y=△ | Grip=L1/R1 | Trigger=L2/R2 | Menu+Stick=D-Pad | Short Menu=Touchpad · Hold=Options</string>
+    <string name="xr_hint_cinema">Quest Touch: A=✕ B=○ X=□ Y=△ | Menu+Stick=D-Pad | Short Menu=Touchpad · Hold=Options | Both Grips+Menu=HUD</string>
+
+    <!-- 3D Status messages -->
+    <string name="xr_status_ready">Aim with Quest controller and press trigger on CONNECT</string>
+    <string name="xr_status_pair_first">First pair your PS5 by pressing \'Pair / 2D Settings\'</string>
+    <string name="xr_status_waiting_surface">Waiting for OpenXR surface…</string>
+    <string name="xr_status_connecting">Connecting to %1$s (%2$s)…</string>
+    <string name="xr_status_connected">Connected in 3D OpenXR Cinema</string>
+    <string name="xr_status_disconnected">Disconnected: %1$s</string>
+    <string name="xr_status_waking">Sending WAKEUP to %1$s (%2$s)…</string>
+    <string name="xr_status_woke">WAKEUP sent to %1$s. Wait 5-10s and press CONNECT.</string>
+    <string name="xr_status_wake_error">WAKEUP error: %1$s</string>
+
+    <!-- 2D Settings / Pairing Activity -->
+    <string name="main_title">Quest PS5 Remote</string>
+    <string name="main_subtitle">Native PS5 Remote Play client · Pairing &amp; 2D Settings</string>
+    <string name="main_gamepad_connected">Controller: %1$s</string>
+    <string name="main_gamepad_none">No BT gamepad detected (pair DualSense in Quest or use Touch Plus)</string>
+    <string name="main_btn_scan">Scan LAN for PS5</string>
+    <string name="main_btn_pair_new">Pair New PS5 (PIN)</string>
+    <string name="main_btn_back_xr">3D Cinema</string>
+    <string name="main_label_quality">Quality: </string>
+    <string name="main_section_paired">Paired consoles</string>
+    <string name="main_section_discovered">Detected on local network (UDP 9302)</string>
+    <string name="main_section_log">Protocol log</string>
+    <string name="main_empty_paired">No PS5 paired yet. Press \'Pair New PS5 (PIN)\'.</string>
+    <string name="main_empty_discovered">No PS5 detected on LAN. Make sure Remote Play is enabled on your PS5.</string>
+    <string name="main_btn_connect_2d">Connect 2D</string>
+    <string name="main_btn_wake">Wake</string>
+    <string name="main_btn_play">Play</string>
+    <string name="main_btn_pair">Pair</string>
+    <string name="main_dialog_pair_title">Pair PS5</string>
+    <string name="main_dialog_pair_info">Keep the \'Link Device\' screen open on your PS5 while completing registration.</string>
+    <string name="main_hint_ip">PS5 IP address (e.g. 192.168.1.100)</string>
+    <string name="main_hint_account_id">PSN Account ID (decimal, 16-char hex, or Base64)</string>
+    <string name="main_hint_pin">8-digit PIN (PS5 &gt; Settings &gt; Remote Play &gt; Link Device)</string>
+    <string name="main_btn_cancel">Cancel</string>
+    <string name="main_log_scanning">Scanning for PS5 on UDP 9302…</string>
+    <string name="main_log_found">Discovery: %1$d PS5 console(s) found</string>
+    <string name="main_log_pairing">Starting PS5 registration at %1$s…</string>
+    <string name="main_log_pair_ok">Pairing OK: %1$s (MAC %2$s)</string>
+    <string name="main_log_pair_err">Pairing ERROR: %1$s</string>
+    <string name="main_log_waking">Sending UDP 9302 WAKEUP to %1$s…</string>
+    <string name="main_log_woke">WAKEUP sent to %1$s</string>
+    <string name="main_log_wake_err">WAKEUP ERROR: %1$s</string>
+    <string name="main_log_connecting">Connecting to %1$s (%2$s) [%3$s]…</string>
+    <string name="main_log_xr_fallback">OpenXR fallback: %1$s</string>
+
+    <!-- 2D Stream Activity -->
+    <string name="stream_connecting">Connecting to %1$s (%2$s)…</string>
+    <string name="stream_btn_disconnect">Disconnect</string>
+    <string name="stream_disconnected">Disconnected: %1$s</string>
+</resources>
