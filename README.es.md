@@ -70,7 +70,7 @@ Esta aplicación acepta directamente **los tres formatos habituales** (sin conve
 ## 3. Cómo Compilar e Instalar en Meta Quest 3
 
 ### Opción A — Instalar un APK Ya Compilado (Más Rápido)
-Si descargas un `.apk` desde la sección *Releases* de GitHub:
+Si descargas un `.apk` desde [GitHub Releases](https://github.com/ConeCafe/quest-ps5-remote/releases):
 
 1. Instala [Android Platform Tools (`adb`)](https://developer.android.com/tools/releases/platform-tools).
 2. Conecta tus Quest 3 por USB y ejecuta:
@@ -91,7 +91,7 @@ Si descargas un `.apk` desde la sección *Releases* de GitHub:
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/<tu-usuario>/quest-ps5-remote.git
+   git clone https://github.com/ConeCafe/quest-ps5-remote.git
    cd quest-ps5-remote
    ```
 2. Define la variable `ANDROID_HOME` (o crea un archivo `local.properties` con `sdk.dir=/ruta/a/Android/Sdk` — ignorado por Git).
