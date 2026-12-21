@@ -165,6 +165,18 @@ Empareja tu DualSense desde **Ajustes de Meta Quest > Dispositivos > Bluetooth**
 
 ---
 
+## Agradecimientos y Créditos
+
+Todo el código fuente en Kotlin y C++17 de este repositorio ha sido escrito desde cero, sin copiar archivos de código de otras aplicaciones. No obstante, este proyecto no habría sido posible sin la investigación abierta del protocolo, las especificaciones y las librerías de código abierto de los siguientes proyectos y autores:
+
+- **[Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki)** (de Florian Märkl / `thestr4ng3r`) y **[chiaki-ng](https://github.com/streetpea/chiaki-ng)** (de `streetpea` y colaboradores) — Enorme agradecimiento por su trabajo pionero de ingeniería inversa y documentación abierta del protocolo PlayStation 4/5 Remote Play (descubrimiento, registro, transporte Takion v12, esquemas Protobuf, cifrado y formato de eventos DualSense).
+- **James S. Plank / [Jerasure](https://github.com/tsuraan/Jerasure)** — Referencia clásica para los códigos de corrección de borrados Cauchy Reed-Solomon sobre $\text{GF}(2^8)$.
+- **[Khronos Group — OpenXR y OpenXR Loader for Android](https://github.com/KhronosGroup/OpenXR-SDK-Source)** (Apache 2.0) — Cargador OpenXR (`org.khronos.openxr:openxr_loader_for_android`) y especificaciones `XR_KHR_android_surface_swapchain` y `XR_KHR_composition_layer_cylinder`.
+- **Meta Platforms (Extensiones OpenXR para Meta Quest)** — Especificaciones de `XR_FB_passthrough`, `XR_FB_composition_layer_image_layout` y `XR_FB_composition_layer_settings`.
+- **AndroidX (`core-ktx`, `appcompat`)** (Google, Apache 2.0), **[Kotlinx Coroutines](https://github.com/Kotlin/kotlinx.coroutines)** (JetBrains, Apache 2.0) y **[JUnit 4](https://junit.org/junit4/)** (EPL 1.0).
+
+---
+
 ## Licencia
 
 Publicado bajo licencia [MIT](LICENSE). PlayStation, PS5, DualSense y Meta Quest son marcas registradas de sus respectivos propietarios. Este proyecto es una implementación independiente de código abierto y no está afiliado a Sony Interactive Entertainment ni a Meta Platforms.
