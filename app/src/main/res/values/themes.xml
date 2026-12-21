@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QuestPS5Remote" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0D1117</item>
+        <item name="android:colorPrimary">#1F6FEB</item>
+        <item name="android:colorAccent">#58A6FF</item>
+    </style>
+
+    <style name="Theme.QuestPS5Remote.Fullscreen" parent="Theme.QuestPS5Remote">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

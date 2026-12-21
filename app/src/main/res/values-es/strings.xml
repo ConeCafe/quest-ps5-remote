@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quest PS5 Remote XR</string>
+
+    <!-- Presets -->
+    <string name="preset_1080_h265_high">1080p · 60 FPS · H.265 Alta (25 Mbps)</string>
+    <string name="preset_1080_h265_ultra">1080p · 60 FPS · H.265 Ultra (35 Mbps)</string>
+    <string name="preset_1080_h265_max">1080p · 60 FPS · H.265 Máxima (50 Mbps)</string>
+    <string name="preset_1080_h264_high">1080p · 60 FPS · H.264 Alta (25 Mbps)</string>
+    <string name="preset_1080_h265_hdr">1080p · 60 FPS · H.265 HDR (35 Mbps, experimental)</string>
+    <string name="preset_720_h265">720p · 60 FPS · H.265 (12 Mbps)</string>
+
+    <!-- Language toggle -->
+    <string name="lang_toggle_label">ES / EN</string>
+    <string name="lang_current_badge">Idioma: ES</string>
+
+    <!-- 3D OpenXR Launcher & Cinema HUD -->
+    <string name="xr_title">Quest PS5 Remote · Cine 3D OpenXR</string>
+    <string name="xr_console_unpaired">Sin vincular</string>
+    <string name="xr_console_summary">Consola: %1$s  ·  Passthrough: %2$d%%</string>
+    <string name="xr_btn_connect_3d">CONECTAR EN CINE 3D (%1$s)</string>
+    <string name="xr_btn_wake">Despertar PS5</string>
+    <string name="xr_btn_pair_pin">Vincular PS5 (Abrir PIN)</string>
+    <string name="xr_btn_quality">Calidad: %1$s</string>
+    <string name="xr_btn_pair_settings">Vincular / Ajustes 2D</string>
+    <string name="xr_btn_pt_down">Passthrough -</string>
+    <string name="xr_btn_pt_up">Passthrough +</string>
+    <string name="xr_btn_recenter">Recentrar</string>
+    <string name="xr_btn_exit">Salir</string>
+    <string name="xr_btn_touchpad">Touchpad</string>
+    <string name="xr_btn_ps">Botón PS</string>
+    <string name="xr_btn_keyframe">Keyframe</string>
+    <string name="xr_btn_hide_hud">Ocultar HUD</string>
+    <string name="xr_btn_size_down">Tamaño -</string>
+    <string name="xr_btn_size_up">Tamaño +</string>
+    <string name="xr_btn_curve_down">Curva -</string>
+    <string name="xr_btn_curve_up">Curva +</string>
+    <string name="xr_btn_room_down">Sala -</string>
+    <string name="xr_btn_room_up">Sala +</string>
+    <string name="xr_btn_haptics_on">Vibración: ON</string>
+    <string name="xr_btn_haptics_off">Vibración: OFF</string>
+    <string name="xr_btn_disconnect_menu">Desconectar y volver al menú</string>
+    <string name="xr_cinema_metrics">Pantalla: ~%1$d"  ·  Curva: %2$d%%  ·  Passthrough: %3$d%%  ·  Atajo: L1+R1+Menú</string>
+    <string name="xr_hint_launcher">Quest Touch: A=✕ B=○ X=□ Y=△ | Grip=L1/R1 | Gatillo=L2/R2 | Menú+Stick=Cruceta | Menú corto=Touchpad · largo=Options</string>
+    <string name="xr_hint_cinema">Quest Touch: A=✕ B=○ X=□ Y=△ | Menú+Stick=Cruceta | Menú corto=Touchpad · largo=Options | Grip Izq+Der+Menú=HUD</string>
+
+    <!-- 3D Status messages -->
+    <string name="xr_status_ready">Apunta con el mando Quest y pulsa gatillo en CONECTAR</string>
+    <string name="xr_status_pair_first">Primero vincula tu PS5 pulsando \'Vincular / Ajustes 2D\'</string>
+    <string name="xr_status_waiting_surface">Esperando superficie OpenXR…</string>
+    <string name="xr_status_connecting">Conectando a %1$s (%2$s)…</string>
+    <string name="xr_status_connected">Conectado en Cine 3D OpenXR</string>
+    <string name="xr_status_disconnected">Desconectado: %1$s</string>
+    <string name="xr_status_waking">Enviando WAKEUP a %1$s (%2$s)…</string>
+    <string name="xr_status_woke">WAKEUP enviado a %1$s. Espera 5-10s y pulsa CONECTAR.</string>
+    <string name="xr_status_wake_error">Error WAKEUP: %1$s</string>
+
+    <!-- 2D Settings / Pairing Activity -->
+    <string name="main_title">Quest PS5 Remote</string>
+    <string name="main_subtitle">Cliente nativo PS5 Remote Play · Vinculación y Ajustes 2D</string>
+    <string name="main_gamepad_connected">Mando: %1$s</string>
+    <string name="main_gamepad_none">Sin mando BT detectado (empareja DualSense o usa Touch Plus)</string>
+    <string name="main_btn_scan">Buscar PS5 en red</string>
+    <string name="main_btn_pair_new">Vincular nueva PS5 (PIN)</string>
+    <string name="main_btn_back_xr">Cine 3D</string>
+    <string name="main_label_quality">Calidad: </string>
+    <string name="main_section_paired">Consolas vinculadas</string>
+    <string name="main_section_discovered">Detectadas en red local (UDP 9302)</string>
+    <string name="main_section_log">Registro de protocolo</string>
+    <string name="main_empty_paired">Ninguna PS5 vinculada. Pulsa \'Vincular nueva PS5 (PIN)\'.</string>
+    <string name="main_empty_discovered">No se detectaron PS5 en la LAN. Verifica que Uso a distancia esté activo.</string>
+    <string name="main_btn_connect_2d">Conectar 2D</string>
+    <string name="main_btn_wake">Despertar</string>
+    <string name="main_btn_play">Jugar</string>
+    <string name="main_btn_pair">Vincular</string>
+    <string name="main_dialog_pair_title">Vincular PS5</string>
+    <string name="main_dialog_pair_info">Deja abierta la pantalla \'Vincular dispositivo\' en tu PS5 mientras completas el registro.</string>
+    <string name="main_hint_ip">IP de la PS5 (ej. 192.168.1.100)</string>
+    <string name="main_hint_account_id">PSN Account ID (decimal, Hex 16 chars o Base64)</string>
+    <string name="main_hint_pin">PIN de 8 dígitos (PS5 &gt; Ajustes &gt; Uso a distancia &gt; Vincular)</string>
+    <string name="main_btn_cancel">Cancelar</string>
+    <string name="main_log_scanning">Buscando PS5 en UDP 9302…</string>
+    <string name="main_log_found">Discovery: %1$d PS5 encontrada(s)</string>
+    <string name="main_log_pairing">Iniciando registro PS5 en %1$s…</string>
+    <string name="main_log_pair_ok">Vinculación OK: %1$s (MAC %2$s)</string>
+    <string name="main_log_pair_err">ERROR registro: %1$s</string>
+    <string name="main_log_waking">Enviando WAKEUP UDP 9302 a %1$s…</string>
+    <string name="main_log_woke">WAKEUP enviado a %1$s</string>
+    <string name="main_log_wake_err">ERROR WAKEUP: %1$s</string>
+    <string name="main_log_connecting">Conectando a %1$s (%2$s) [%3$s]…</string>
+    <string name="main_log_xr_fallback">OpenXR fallback: %1$s</string>
+
+    <!-- 2D Stream Activity -->
+    <string name="stream_connecting">Conectando con %1$s (%2$s)…</string>
+    <string name="stream_btn_disconnect">Desconectar</string>
+    <string name="stream_disconnected">Desconectado: %1$s</string>
+</resources>
