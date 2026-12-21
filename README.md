@@ -165,6 +165,18 @@ Pair your DualSense directly in **Meta Quest Settings > Devices > Bluetooth** �
 
 ---
 
+## Acknowledgments & Credits
+
+All Kotlin and C++17 source code in this repository was written from scratch, without copying source files from external applications. However, building an open-source PS5 Remote Play & OpenXR client would not have been possible without the protocol research, specifications, and open-source libraries created by the following projects and authors:
+
+- **[Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki)** (by Florian Märkl / `thestr4ng3r`) and **[chiaki-ng](https://github.com/streetpea/chiaki-ng)** (by `streetpea` and contributors) — Huge thanks for their foundational open-source reverse-engineering and documentation of the PlayStation 4/5 Remote Play protocol (discovery, registration, Takion v12 framing, Protobuf schemas, encryption flow, and DualSense feedback formats).
+- **James S. Plank / [Jerasure](https://github.com/tsuraan/Jerasure)** — Reference literature for original Cauchy Reed-Solomon erasure coding over $\text{GF}(2^8)$.
+- **[Khronos Group — OpenXR & OpenXR Loader for Android](https://github.com/KhronosGroup/OpenXR-SDK-Source)** (Apache 2.0) — OpenXR 1.1 loader (`org.khronos.openxr:openxr_loader_for_android`) and `XR_KHR_android_surface_swapchain` / `XR_KHR_composition_layer_cylinder` specifications.
+- **Meta Platforms (Meta Quest OpenXR Extensions)** — Specifications for `XR_FB_passthrough`, `XR_FB_composition_layer_image_layout`, and `XR_FB_composition_layer_settings`.
+- **AndroidX (`core-ktx`, `appcompat`)** (Google, Apache 2.0), **[Kotlinx Coroutines](https://github.com/Kotlin/kotlinx.coroutines)** (JetBrains, Apache 2.0), and **[JUnit 4](https://junit.org/junit4/)** (EPL 1.0).
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE). PlayStation, PS5, DualSense, and Meta Quest are trademarks of their respective owners. This project is an independent open-source implementation and is not affiliated with Sony Interactive Entertainment or Meta Platforms.
